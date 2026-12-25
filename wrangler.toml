@@ -1,0 +1,8 @@
+name = "fixcorp-api"
+main = "worker.js"
+compatibility_date = "2026-12-25"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "fixcorp-reparations"
+database_id = "f6b24638-06cf-490c-8fd0-6e88bc1a0778"
